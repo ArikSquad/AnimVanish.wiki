@@ -45,7 +45,7 @@ If true, Armor Stand will have the same armor as the player
 
 ---
 
-# Full default config.yml
+### Full default config.yml
 <details>
 <summary>config.yml</summary>
 
@@ -84,3 +84,9 @@ debug: false
 ```
 
 </details>
+
+---
+
+# lang/*.yml
+#### prefix
+`default: "[<color:#AFEEEE>AnimVanish</color>]"`
