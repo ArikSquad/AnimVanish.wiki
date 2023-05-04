@@ -1,3 +1,4 @@
+# config.yml
 Here's all the configuration instructions for AnimVanish
 
 #### debug
